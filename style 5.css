@@ -1,0 +1,149 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#090909;
+color:#fff;
+overflow-x:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+text-align:center;
+}
+
+.background{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#120018,#3a003d,#000);
+z-index:-2;
+}
+
+.background::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:radial-gradient(circle,#ff4d6d33 0%,transparent 70%);
+animation:pulse 6s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);opacity:.4;}
+50%{transform:scale(1.3);opacity:1;}
+100%{transform:scale(1);opacity:.4;}
+}
+
+.hero{
+width:90%;
+max-width:700px;
+padding:30px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:25px;
+box-shadow:0 0 30px rgba(255,0,100,.3);
+}
+
+.hero h3{
+color:#ff7ca5;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero h1 span{
+color:#ff3b6b;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-bottom:35px;
+}
+
+.countdown div{
+width:90px;
+height:90px;
+background:rgba(255,255,255,.1);
+border-radius:20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.countdown span{
+font-size:30px;
+font-weight:bold;
+}
+
+input,select{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:12px;
+font-size:18px;
+outline:none;
+}
+
+button{
+padding:15px 35px;
+margin-top:15px;
+border:none;
+border-radius:50px;
+background:#ff3b6b;
+color:#fff;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#ff5d87;
+}
+
+#hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:40px;
+}
+
+.countdown div{
+width:70px;
+height:70px;
+}
+
+.countdown span{
+font-size:22px;
+}
+
+}
